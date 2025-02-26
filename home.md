@@ -1,4 +1,4 @@
-# 📖 Sistema de Raridade - Ox Inventory (Redesign Elysium by MRI Studios)
+# 📖 Documentação - Sistema de Raridade - Ox Inventory (Redesign Elysium by MRI Studios)
 
 ## 🎨 Raridades Disponíveis
 Os itens no inventário podem ter diferentes níveis de raridade, cada um podendo ser usado para diferenciar qualidade, efeitos ou valores.
